@@ -1,0 +1,42 @@
+{
+  "HOT_BIG_SSD" : {
+    "SSD" : 0.8646256598122299,
+    "ARCHIVE" : 0.0,
+    "HDD" : 0.0
+  },
+  "COLD_SMALL_HDD" : {
+    "SSD" : -0.05420000000000001,
+    "ARCHIVE" : -0.06878000000000001,
+    "HDD" : 0.0
+  },
+  "COLD_SMALL_SSD" : {
+    "SSD" : 0.0,
+    "ARCHIVE" : 0.0,
+    "HDD" : 0.0
+  },
+  "COLD_BIG_HDD" : {
+    "SSD" : -0.32300000000000006,
+    "ARCHIVE" : 0.27512000000000003,
+    "HDD" : 0.0
+  },
+  "COLD_BIG_ARCHIVE" : {
+    "SSD" : -0.17,
+    "ARCHIVE" : 0.5217031000000001,
+    "HDD" : 0.0
+  },
+  "COLD_BIG_SSD" : {
+    "SSD" : -0.15000000000000002,
+    "ARCHIVE" : 0.34815724792,
+    "HDD" : 0.0
+  },
+  "HOT_SMALL_SSD" : {
+    "SSD" : 0.44707,
+    "ARCHIVE" : 0.0,
+    "HDD" : 0.0
+  },
+  "HOT_BIG_HDD" : {
+    "SSD" : 0.10200000000000001,
+    "ARCHIVE" : 0.0,
+    "HDD" : 0.0
+  }
+}
